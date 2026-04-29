@@ -1,0 +1,69 @@
+{
+    "Austin": {
+        "meta": {
+            "count": 4,
+            "links": {
+                "self": "https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&keyword=Austin&view=LIGHT&page%5Blimit%5D=1",
+                "next": "https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&keyword=Austin&view=LIGHT&page%5Boffset%5D=1&page%5Blimit%5D=1",
+                "last": "https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&keyword=Austin&view=LIGHT&page%5Boffset%5D=3&page%5Blimit%5D=1"
+            }
+        },
+        "data": [
+            {
+                "type": "location",
+                "subType": "CITY",
+                "name": "AUSTIN",
+                "detailedName": "AUSTIN/TX/US",
+                "id": "CAUS",
+                "self": {
+                    "href": "https://test.api.amadeus.com/v1/reference-data/locations/CAUS",
+                    "methods": [
+                        "GET"
+                    ]
+                },
+                "iataCode": "AUS",
+                "address": {
+                    "cityName": "AUSTIN",
+                    "countryName": "UNITED STATES OF AMERICA"
+                }
+            }
+        ]
+    },
+    "Mexico City": {
+        "meta": {
+            "count": 1,
+            "links": {
+                "self": "https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&keyword=Mexico%20City&view=LIGHT&page%5Blimit%5D=1"
+            }
+        },
+        "data": [
+            {
+                "type": "location",
+                "subType": "CITY",
+                "name": "MEXICO CITY",
+                "detailedName": "MEXICO CITY/MX",
+                "id": "CMEX",
+                "self": {
+                    "href": "https://test.api.amadeus.com/v1/reference-data/locations/CMEX",
+                    "methods": [
+                        "GET"
+                    ]
+                },
+                "iataCode": "MEX",
+                "address": {
+                    "cityName": "MEXICO CITY",
+                    "countryName": "MEXICO"
+                }
+            }
+        ]
+    },
+    "Susuka": {
+        "meta": {
+            "count": 0,
+            "links": {
+                "self": "https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&keyword=Susuka&view=LIGHT&page%5Blimit%5D=1"
+            }
+        },
+        "data": []
+    }
+}
